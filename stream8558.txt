@@ -1,0 +1,11 @@
+stream1=rtsp://admin:47290aaa@109.132.176.42:3003/Streaming/Channels/101
+stream2=http://sip1.egaletcp.net/download/norecnolive.mp4
+audio_stream=/home/ayoub/validation/test.mp3
+interval=36000
+text=000000
+color=0xffff00ff
+port=8558
+latency=2
+flag_auth=0
+username=admin
+password=power1234

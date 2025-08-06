@@ -1,0 +1,4 @@
+DB_HOST=voip.alip.be
+DB_USER=u_flux_RSTP
+DB_PASS=#flux_RSTP#!!
+DB_NAME=EAGLE_local

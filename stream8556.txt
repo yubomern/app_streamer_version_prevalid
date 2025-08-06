@@ -1,0 +1,14 @@
+stream1=http://sip1.egaletcp.net/download/norec.mp4
+stream2=http://sip1.egaletcp.net/download/norecnolive.mp4
+audio_stream=/home/ayoub/validation/test.mp3
+interval=36000
+text=000000
+color=0xf11f88ff
+port=8551
+latency=2
+username=admin
+password=power1234
+flag_auth=1
+stream_uri=rtsp://admin:47290aaa@109.132.176.42:3003/Streaming/Channels/102
+overlay_text=Live Stream
+key=SECRET123456

@@ -1,0 +1,4 @@
+# Format: mount_point|video_source|text_overlay|allowed_ips
+/test|/path/to/video.mp4|Test Stream|192.168.1.100,192.168.1.101
+/live|/dev/video0|Live Camera|*
+/secure|/path/to/secure.mp4|Secure Stream|10.0.0.5

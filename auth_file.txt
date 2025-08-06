@@ -1,0 +1,3 @@
+username=admin
+password=password 
+ip_auorised =  127.0.0.1
